@@ -1,0 +1,37 @@
+construct
+Copyright (c) 2026 pkar
+
+Licensed under the MIT License (LICENSE).
+
+This product includes:
+
+- github.com/google/go-containerregistry, Copyright Google LLC, under the
+  Apache License 2.0 (its LICENSE file).
+- github.com/docker/cli, under the Apache License 2.0 (its LICENSE file),
+  whose NOTICE reads:
+
+      Docker
+      Copyright 2012-2017 Docker, Inc.
+
+      This product includes software developed at Docker, Inc. (https://www.docker.com).
+
+- github.com/docker/docker-credential-helpers, Copyright (c) 2016 David
+  Calavera, under the MIT license (its LICENSE file).
+- github.com/klauspost/compress, Copyright (c) 2012 The Go Authors and
+  Copyright (c) 2019 Klaus Post, under the BSD 3-Clause license (its
+  LICENSE file). Its zstd/internal/xxhash is Copyright (c) 2016 Caleb
+  Spare, under the MIT license, and its internal/snapref is Copyright (c)
+  2011 The Snappy-Go Authors, under the BSD 3-Clause license.
+- github.com/opencontainers/go-digest, Copyright 2019, 2020 OCI
+  Contributors and Copyright 2016 Docker, Inc., under the Apache License
+  2.0 (its LICENSE file).
+- github.com/opencontainers/image-spec, Copyright 2016 The Linux
+  Foundation, under the Apache License 2.0 (its LICENSE file).
+- github.com/sirupsen/logrus, Copyright (c) 2014 Simon Eskildsen, under
+  the MIT license (its LICENSE file).
+- golang.org/x/sync and golang.org/x/sys, Copyright 2009 The Go Authors,
+  under the BSD 3-Clause license (their LICENSE files).
+- gopkg.in/yaml.v3, under the MIT and Apache 2.0 licenses (its LICENSE
+  file), whose NOTICE reads:
+
+      Copyright 2011-2016 Canonical Ltd.

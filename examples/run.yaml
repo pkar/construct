@@ -3,7 +3,7 @@
 # Each run layer runs its script as root in a container started from the
 # base image (Apple container, docker, or podman), and the files the script
 # changes become the layer. Run layers come before file layers. Results are
-# cached, and construct.lock pins them; see README.md.
+# cached, and construct.lock pins them; see docs/run-layers.md.
 
 base: ubuntu:24.04
 platforms: [linux/arm64, linux/amd64]
